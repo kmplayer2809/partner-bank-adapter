@@ -1,0 +1,11 @@
+package vn.example.adapter.core
+
+data class TopupRequest(val requestId: String, val walletId: String, val bankAccount: String, val amount: Long)
+
+data class TopupResult(val requestId: String, val bankRef: String, val status: String)
+
+/** Mỗi ngân hàng đối tác cài một adapter. */
+interface BankAdapter {
+    val bankCode: String
+    fun topup(req: TopupRequest): TopupResult
+}
