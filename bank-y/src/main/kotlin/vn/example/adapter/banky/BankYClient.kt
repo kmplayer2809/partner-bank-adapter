@@ -1,0 +1,28 @@
+package vn.example.adapter.banky
+
+import okhttp3.MediaType.Companion.toMediaType
+import okhttp3.OkHttpClient
+import okhttp3.Request
+import okhttp3.RequestBody.Companion.toRequestBody
+import vn.example.adapter.core.TopupRequest
+import java.io.IOException
+import java.time.Duration
+
+/** Gọi API trừ tiền của ngân hàng Y. Ngân hàng Y tự chống trùng theo request_id trong 24 giờ. */
+class BankYClient(private val cfg: BankYConfig) {
+    private val http = OkHttpClient.Builder()
+        .callTimeout(Duration.ofSeconds(cfg.timeoutSeconds))
+        .build()
+
+    fun debit(req: TopupRequest): String {
+        val json = """{"merchant_id":"${cfg.merchantId}","request_id":"${req.requestId}","account":"${req.bankAccount}","amount":${req.amount}}"""
+        val call = Request.Builder()
+            .url("${cfg.baseUrl}/v2/debit")
+            .post(json.toRequestBody("application/json".toMediaType()))
+            .build()
+        http.newCall(call).execute().use { res ->
+            if (!res.isSuccessful) throw IOException("ngân hàng Y trả ${res.code}")
+            return res.header("X-Bank-Ref") ?: req.requestId
+        }
+    }
+}
