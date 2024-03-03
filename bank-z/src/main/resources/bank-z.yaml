@@ -1,0 +1,9 @@
+# Ngân hàng Z: tham số gọi API nạp tiền (sandbox)
+bank-z:
+  base-url: https://sandbox.bank-z.example/api
+  merchant-id: MERCHANT-DEMO-Z
+  timeout_seconds: 15
+  signature:
+    algorithm: HmacSHA256
+    # ngân hàng Z từ chối request có X-Timestamp lệch quá ngưỡng này
+    max_clock_skew_seconds: 30
