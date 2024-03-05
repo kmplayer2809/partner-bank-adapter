@@ -26,3 +26,7 @@ class BankYTopupFlow(cfg: BankYFile) : BankAdapter {
         TopupResult(req.requestId, bankRef, "SUCCESS")
     }
 }
+
+
+// == ghi chú thay đổi ==
+// - Tách lỗi 4xx khỏi lỗi 5xx của ngân hàng Y
