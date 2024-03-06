@@ -1,0 +1,11 @@
+# Ngân hàng Y: tham số gọi API nạp tiền (sandbox)
+bank-y:
+  base-url: https://sandbox.bank-y.example/api
+  merchant-id: MERCHANT-DEMO-Y
+  # mỗi lần gọi chờ tối đa bao nhiêu giây
+  timeout_seconds: 20
+  retry:
+    max_attempts: 3
+    backoff_ms: 500
+ledger:
+  base-url: http://ewallet-ledger-service.internal
