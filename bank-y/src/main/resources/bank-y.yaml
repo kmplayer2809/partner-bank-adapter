@@ -9,3 +9,7 @@ bank-y:
     backoff_ms: 500
 ledger:
   base-url: http://ewallet-ledger-service.internal
+
+
+# == ghi chú thay đổi ==
+# - Log request_id khi gọi ngân hàng Y
