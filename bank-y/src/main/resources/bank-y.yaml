@@ -13,3 +13,4 @@ ledger:
 
 # == ghi chú thay đổi ==
 # - Log request_id khi gọi ngân hàng Y
+# - Tách lỗi 4xx khỏi lỗi 5xx của ngân hàng Y
