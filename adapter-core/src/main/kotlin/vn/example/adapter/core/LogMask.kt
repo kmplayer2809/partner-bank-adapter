@@ -2,5 +2,7 @@ package vn.example.adapter.core
 
 /** Che dữ liệu nhạy cảm trước khi ghi log. */
 object LogMask {
-    fun account(no: String): String = no // TODO: che trước khi lên production
+    /** Chỉ giữ 4 số cuối của số tài khoản. */
+    fun account(no: String): String =
+        if (no.length <= 4) "****" else "*".repeat(no.length - 4) + no.takeLast(4)
 }
