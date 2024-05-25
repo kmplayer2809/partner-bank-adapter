@@ -7,3 +7,7 @@ bank-z:
     algorithm: HmacSHA256
     # ngân hàng Z từ chối request có X-Timestamp lệch quá ngưỡng này
     max_clock_skew_seconds: 30
+
+
+# == ghi chú thay đổi ==
+# - Sửa typo thông báo lỗi ngân hàng Z
