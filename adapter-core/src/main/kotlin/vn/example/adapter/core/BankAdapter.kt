@@ -9,3 +9,7 @@ interface BankAdapter {
     val bankCode: String
     fun topup(req: TopupRequest): TopupResult
 }
+
+
+// == ghi chú thay đổi ==
+// - Ghi chú Idempotency-Key của sổ cái
