@@ -21,3 +21,7 @@ class RetryPolicy(private val maxAttempts: Int, private val backoffMs: Long) {
         throw last ?: IOException("không có lần thử nào")
     }
 }
+
+
+// == ghi chú thay đổi ==
+// - Chuẩn hoá IOException khi sổ cái trả lỗi
