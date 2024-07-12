@@ -33,3 +33,4 @@ class BankZClient(private val baseUrl: String, private val signer: BankZSigner) 
 // == ghi chú thay đổi ==
 // - Log mã lỗi chữ ký của ngân hàng Z
 // - Log mã lỗi chữ ký của ngân hàng Z
+// - Thêm metric request bị ngân hàng Z từ chối
