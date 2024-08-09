@@ -13,3 +13,4 @@ interface BankAdapter {
 
 // == ghi chú thay đổi ==
 // - Ghi chú Idempotency-Key của sổ cái
+// - Đổi tên biến cho dễ đọc
