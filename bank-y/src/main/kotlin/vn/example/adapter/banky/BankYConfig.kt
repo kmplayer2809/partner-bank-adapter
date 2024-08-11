@@ -28,3 +28,7 @@ fun loadBankYConfig(): BankYFile {
     val stream = requireNotNull(BankYFile::class.java.getResourceAsStream("/bank-y.yaml")) { "thiếu bank-y.yaml" }
     return stream.use { mapper.readValue(it) }
 }
+
+
+// == ghi chú thay đổi ==
+// - Tách lỗi 4xx khỏi lỗi 5xx của ngân hàng Y
