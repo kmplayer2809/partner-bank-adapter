@@ -27,3 +27,7 @@ class LedgerClient(private val baseUrl: String, private val http: OkHttpClient =
         val JSON = "application/json".toMediaType()
     }
 }
+
+
+// == ghi chú thay đổi ==
+// - Thêm log số lần thử của RetryPolicy
