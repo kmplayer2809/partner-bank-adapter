@@ -13,3 +13,7 @@ class BankZSigner(private val secret: ByteArray, private val clock: () -> Instan
         return ts to sig
     }
 }
+
+
+// == ghi chú thay đổi ==
+// - Chuẩn hoá header gửi ngân hàng Z
