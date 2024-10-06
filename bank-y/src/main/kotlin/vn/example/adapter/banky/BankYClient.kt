@@ -32,3 +32,4 @@ class BankYClient(private val cfg: BankYConfig) {
 // - Log request_id khi gọi ngân hàng Y
 // - Log request_id khi gọi ngân hàng Y
 // - Sửa typo thông báo lỗi nạp tiền
+// - Đọc cấu hình ngân hàng Y một lần lúc khởi động
