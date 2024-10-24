@@ -6,8 +6,12 @@ import javax.crypto.spec.SecretKeySpec
 
 /** Ký request gửi ngân hàng Z: HMAC-SHA256 trên "timestamp.body". */
 class BankZSigner(private val secret: ByteArray, private val clock: () -> Instant = Instant::now) {
+    /** Giờ ngân hàng Z trừ giờ pod (giây), cập nhật mỗi clock_sync_interval_minutes. */
+    @Volatile
+    var offsetSeconds: Long = 0
+
     fun sign(body: String): Pair<String, String> {
-        val ts = clock().epochSecond.toString()
+        val ts = (clock().epochSecond + offsetSeconds).toString()
         val mac = Mac.getInstance("HmacSHA256").apply { init(SecretKeySpec(secret, "HmacSHA256")) }
         val sig = mac.doFinal("$ts.$body".toByteArray()).joinToString("") { "%02x".format(it) }
         return ts to sig
