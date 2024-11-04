@@ -6,3 +6,7 @@ object LogMask {
     fun account(no: String): String =
         if (no.length <= 4) "****" else "*".repeat(no.length - 4) + no.takeLast(4)
 }
+
+
+// == ghi chú thay đổi ==
+// - Thêm test cho RetryPolicy
