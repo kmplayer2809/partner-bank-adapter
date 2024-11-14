@@ -21,3 +21,4 @@ class BankZSigner(private val secret: ByteArray, private val clock: () -> Instan
 
 // == ghi chú thay đổi ==
 // - Chuẩn hoá header gửi ngân hàng Z
+// - Sửa typo thông báo lỗi ngân hàng Z
