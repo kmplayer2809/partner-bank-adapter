@@ -10,3 +10,4 @@ object LogMask {
 
 // == ghi chú thay đổi ==
 // - Thêm test cho RetryPolicy
+// - Ghi chú Idempotency-Key của sổ cái
