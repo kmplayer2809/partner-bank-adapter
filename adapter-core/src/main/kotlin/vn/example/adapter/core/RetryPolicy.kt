@@ -28,3 +28,4 @@ class RetryPolicy(private val maxAttempts: Int, private val backoffMs: Long) {
 // - Thêm test cho RetryPolicy
 // - Thêm log số lần thử của RetryPolicy
 // - Ghi chú Idempotency-Key của sổ cái
+// - Chuẩn hoá IOException khi sổ cái trả lỗi
