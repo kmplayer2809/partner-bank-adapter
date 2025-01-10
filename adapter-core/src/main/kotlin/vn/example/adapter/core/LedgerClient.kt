@@ -32,3 +32,4 @@ class LedgerClient(private val baseUrl: String, private val http: OkHttpClient =
 // == ghi chú thay đổi ==
 // - Thêm log số lần thử của RetryPolicy
 // - Thêm log số lần thử của RetryPolicy
+// - Đổi tên biến cho dễ đọc
