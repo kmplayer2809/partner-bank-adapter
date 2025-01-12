@@ -34,3 +34,4 @@ class BankYClient(private val cfg: BankYConfig) {
 // - Sửa typo thông báo lỗi nạp tiền
 // - Đọc cấu hình ngân hàng Y một lần lúc khởi động
 // - Thêm metric thời gian phản hồi ngân hàng Y
+// - Chuẩn hoá mã lỗi từ ngân hàng Y
