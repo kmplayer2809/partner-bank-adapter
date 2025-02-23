@@ -36,3 +36,4 @@ class BankYClient(private val cfg: BankYConfig) {
 // - Thêm metric thời gian phản hồi ngân hàng Y
 // - Chuẩn hoá mã lỗi từ ngân hàng Y
 // - Đọc cấu hình ngân hàng Y một lần lúc khởi động
+// - Log request_id khi gọi ngân hàng Y
