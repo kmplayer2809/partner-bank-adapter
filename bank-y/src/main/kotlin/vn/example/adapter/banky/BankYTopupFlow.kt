@@ -35,3 +35,4 @@ class BankYTopupFlow(cfg: BankYFile) : BankAdapter {
 // - Đọc cấu hình ngân hàng Y một lần lúc khởi động
 // - Tách lỗi 4xx khỏi lỗi 5xx của ngân hàng Y
 // - Thêm metric thời gian phản hồi ngân hàng Y
+// - Tách lỗi 4xx khỏi lỗi 5xx của ngân hàng Y
