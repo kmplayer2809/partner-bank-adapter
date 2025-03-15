@@ -5,7 +5,7 @@ bank-y:
   # mỗi lần gọi chờ tối đa bao nhiêu giây
   timeout_seconds: 20
   retry:
-    max_attempts: 4
+    max_attempts: 2
     backoff_ms: 500
 ledger:
   base-url: http://ewallet-ledger-service.internal
