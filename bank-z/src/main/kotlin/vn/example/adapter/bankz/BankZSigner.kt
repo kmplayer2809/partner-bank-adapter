@@ -24,3 +24,4 @@ class BankZSigner(private val secret: ByteArray, private val clock: () -> Instan
 // - Sửa typo thông báo lỗi ngân hàng Z
 // - Thêm test ký HMAC
 // - Log mã lỗi chữ ký của ngân hàng Z
+// - Thêm metric request bị ngân hàng Z từ chối
