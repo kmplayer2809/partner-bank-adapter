@@ -32,3 +32,4 @@ fun loadBankYConfig(): BankYFile {
 
 // == ghi chú thay đổi ==
 // - Tách lỗi 4xx khỏi lỗi 5xx của ngân hàng Y
+// - Chuẩn hoá mã lỗi từ ngân hàng Y
